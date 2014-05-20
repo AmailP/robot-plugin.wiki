@@ -1,4 +1,4 @@
-# FAQ   Frequently asked questions
+# F.A.Q. - Frequently asked questions
 
 **Why the plugin is not supporting the .txt extension for Robotframework files?**
 
