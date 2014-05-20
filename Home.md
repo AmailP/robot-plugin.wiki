@@ -1,3 +1,5 @@
+# FAQ   Frequently asked questions
+
 **Why the plugin is not supporting the .txt extension for Robotframework files?**
 
 This was done intentionally to avoid considering plain text files as Robotframework files. Since the .txt extension is used in many different contexts I would suggest to rename all the Robotframework files to support the .robot extension.
